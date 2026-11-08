@@ -14,8 +14,8 @@ stack:
   - C#
   - ScriptableObjects
 repo: ""
-demo: https://drive.google.com/drive/folders/1CQqry5PNj__V8CvP2Zu-ybV9MXhn8mew?usp=drive_link
-demoLabel: Build herunterladen
+demo: https://willmuth.itch.io/carry-me-home
+demoLabel: Auf itch.io ansehen
 cover: /assets/images/carry-me-home-01.jpg
 draft: false
 ---

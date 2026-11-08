@@ -16,8 +16,8 @@ stack:
   - ProBuilder
   - Git
 repo: ""
-demo: https://drive.google.com/drive/folders/1CQqry5PNj__V8CvP2Zu-ybV9MXhn8mew?usp=drive_link
-demoLabel: Download the build
+demo: https://willmuth.itch.io/grapple-glory
+demoLabel: View on itch.io
 cover: /assets/images/grappleglory-01.jpg
 gallery:
   - /assets/images/grappleglory-02.jpg
