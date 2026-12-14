@@ -1,37 +1,42 @@
 ---
 headline: Über mich
-lead: Unity, Bewegung und die Frage, warum sich etwas richtig anfühlt.
+lead: Game Design an der Hochschule Macromedia, Spiele in Unity und C#.
 ---
 
-Ich heiße Finn Willmann und veröffentliche als **Willmuth**. Der Name steht auf
-itch.io, auf Instagram und über meinen Arbeiten, dahinter steckt dieselbe
-Person.
+Vier Spiele aus 2025 und 2026, zwei im Team und zwei allein. Bei Suitcase Sins,
+einem Game Jam über sieben Tage, lagen Visual Design und 3D-Modelling bei mir.
+Bei Carry Me Home die komplette technische Umsetzung in Unity und das
+Sound-Design. GrappleGlory und Shardcore sind Einzelarbeiten. Auf itch.io und
+Instagram läuft alles unter dem Namen **Willmuth**.
 
-Ich studiere an der Hochschule Macromedia und entwickle Spiele in Unity. Die
-Bandbreite reicht vom Siebentage-Jam im Dreierteam bis zum Prüfungsprojekt, das
-ich allein gestemmt habe: Konzept, Code, Level, Gestaltung.
+## Schwerpunkte
 
-Der rote Faden ist das Spielgefühl. Bei GrappleGlory habe ich die Parcours
-nicht nach Augenmaß gebaut, sondern gegen die Physik-Werte des Controllers
-gerechnet, und das Momentum-System so oft umgebaut, bis Greifhaken, Wallrun und
-Absprung ohne Tempoverlust ineinandergreifen. Solche Detailfragen bringen mich
-weiter als lange Feature-Listen.
+**Spielgefühl.** Die Parcours von GrappleGlory sind gegen die Physikwerte des
+Controllers gerechnet, nicht nach Augenmaß gebaut. Das Momentum-System wurde so
+lange umgebaut, bis Greifhaken, Wallrun und Absprung ohne Tempoverlust
+ineinandergreifen.
 
-Fast genauso wichtig finde ich, nachvollziehbar zu arbeiten. Zu jedem Projekt
-läuft ein Logbuch mit: Problem, Lösung, Begründung. Fehldiagnosen bleiben darin
-stehen und sind als solche markiert. Das hat mir schon mehrfach Stunden
-gespart. Vor allem hat es mir beigebracht, einer plausiblen Erklärung erst dann
-zu trauen, wenn sie sämtliche Symptome abdeckt und nicht bloß das lauteste.
+**Werte in Daten statt im Code.** In Carry Me Home liegen alle Stellschrauben
+der Windmechanik in einem ScriptableObject. Die Level von GrappleGlory baut ein
+Editor-Werkzeug aus einer Koordinatentabelle, die Oberfläche wird im Code
+gezeichnet und die UI-Klänge entstehen zur Laufzeit aus Parametern. Bei
+Shardcore erzeugt ein Generator den Skill-Baum mit über 150 Knoten aus einer
+Tabelle, und ein Bericht aus dem Editor zeigt für jeden Planeten, was ein
+Treffer anrichtet und kostet.
 
-## Werkzeuge
+**Barrierefreiheit.** Mit Shardcore dazugekommen: Farbfilter für drei Arten von
+Farbsehschwäche, drei Schriftgrößen, eine ruhige Kamera und Menüs, die sich
+vollständig mit Tastatur oder Gamepad bedienen lassen. Das Spiel gibt es auf
+Deutsch und Englisch.
 
-Zuhause bin ich in Unity und C#. Dazu kommt Blender für 3D-Assets, eigene
-Shader, und Editor-Werkzeuge überall dort, wo sich Arbeit wiederholt und
-reproduzierbar werden soll. Sound baue ich ebenfalls selbst. Bei GrappleGlory
-entstehen die UI-Klänge zur Laufzeit aus Parametern, statt aus Dateien
-abgespielt zu werden.
+## Arbeitsweise
+
+Zu jedem Projekt läuft ein Logbuch mit: Problem, Lösung, Begründung.
+Fehldiagnosen bleiben darin stehen und sind als solche markiert. Eine Erklärung
+gilt erst als Ursache, wenn sie alle Symptome abdeckt und nicht nur das
+auffälligste.
 
 ## Was ich suche
 
-Im Rahmen meines Studiums suche ich Praxiserfahrung, am liebsten in Form eines
-Praktikums. Langfristig möchte ich in der Spieleentwicklung Fuß fassen.
+Im Rahmen meines Studiums suche ich Praxiserfahrung, am liebsten als Praktikum.
+Langfristig möchte ich in der Spieleentwicklung Fuß fassen.
