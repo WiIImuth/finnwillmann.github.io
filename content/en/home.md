@@ -1,1 +1,3 @@
-I am studying game design and work primarily in Unity. My recent games focus on movement and are intentionally difficult. I am less concerned with what a mechanic can do than with how it feels right—and finding the solution to that question is what brings me joy.
+I study game design and work mostly in Unity. I care less about everything
+a mechanic can do than about how it feels. Refining it until it feels right
+is the part of the work I enjoy most.

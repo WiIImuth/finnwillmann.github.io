@@ -788,10 +788,10 @@ function homePage({ config, L, home, projects, artworks }) {
 
   const featured = projects.filter((p) => p.data.featured !== false).slice(0, 3);
 
-  // Die Ueberschrift traegt sich selbst. Rolle, Werkzeug und Ort stehen
+  // Die Ueberschrift traegt sich selbst. Rolle und Werkzeug stehen
   // deshalb unter dem Satz und nicht als Kicker darueber.
   const werkzeuge = (config.skills?.[0]?.items || []).slice(0, 2).join(", ");
-  const fakten = [pick(config.role, L.code), werkzeuge, pick(config.location, L.code)].filter(Boolean);
+  const fakten = [pick(config.role, L.code), werkzeuge].filter(Boolean);
 
   return `
 <div class="stage">

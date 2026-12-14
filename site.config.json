@@ -6,13 +6,9 @@
     "de": "Spieleentwicklung",
     "en": "Game Development"
   },
-  "location": {
-    "de": "Deutschland",
-    "en": "Germany"
-  },
   "tagline": {
-    "de": "Bewegung ist bei mir kein Mittel zum Zweck, sondern das eigentliche Spiel.",
-    "en": "For me, movement is not a means to an end. It is the game."
+    "de": "Programmierung, Design und 3D für eigene Spiele.",
+    "en": "Programming, design and 3D for my own games."
   },
   "site": {
     "url": "https://finnwillmann.com",
