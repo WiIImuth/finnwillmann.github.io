@@ -3097,6 +3097,114 @@ body.lightbox-open { overflow: hidden; }
    Wellen zu sehen sind. Den Rest deckt das Blatt. */
 .seite-inhalt:has(.blatt) { background: color-mix(in oklab, var(--bg) 15%, transparent); }
 
+/* ---------------------------------------------- Auslauf unter der Kapsel */
+
+/* Was nach oben laeuft, rutscht nicht hart unter die Kapsel, es blendet
+   vorher aus. Ein Streifen in der Farbe des Blatts klebt oben am
+   Bildschirm und liegt ueber dem Inhalt, die Maske laesst ihn nach unten
+   auslaufen. Er steht im Fluss, ruecken muss er dafuer um seine eigene
+   Hoehe nach oben, sonst schoebe er den Inhalt.
+
+   Das Blatt schneidet ihn an seiner Kante ab, den runden Ecken
+   eingeschlossen. Ueber dem Licht des Kopfes liegt er darum nie, nur dort,
+   wo das Blatt schon unter der Kapsel steht. overflow: clip macht keinen
+   Scrollbereich auf, das Kleben bezieht sich weiter auf den Bildschirm.
+   flow-root haelt den negativen Rand im Blatt, sonst zoege er das ganze
+   Blatt mit nach oben.
+
+   Die Farbe kommt als Hintergrund, nicht im Verlauf, damit sie beim
+   Wechsel von hell und dunkel mit dem Blatt ueberblendet. Gemalt wird
+   beim Scrollen nichts neu, der Streifen wird nur verschoben. */
+:root { --auslauf: calc(var(--kopf-h) + var(--s4)); }
+
+/* Ein Sprung per Tab oder Anker haelt so viel Abstand, dass das Ziel
+   unter dem Auslauf steht und nicht halb ausgeblendet darin. */
+html { scroll-padding-top: calc(var(--auslauf) + var(--s1)); }
+
+.blatt::before,
+.page-home .stage-inhalt.blatt::before,
+.page-legal:not(.hat-wellen) main::before {
+  content: "";
+  z-index: 5;
+  display: block;
+  height: var(--auslauf);
+  pointer-events: none;
+  background: var(--bg);
+  transition: background-color 0.4s ease;
+  -webkit-mask: linear-gradient(
+    to bottom,
+    #000 0 40%,
+    rgb(0 0 0 / 0.86) 55%,
+    rgb(0 0 0 / 0.55) 70%,
+    rgb(0 0 0 / 0.22) 85%,
+    transparent
+  );
+  mask: linear-gradient(
+    to bottom,
+    #000 0 40%,
+    rgb(0 0 0 / 0.86) 55%,
+    rgb(0 0 0 / 0.55) 70%,
+    rgb(0 0 0 / 0.22) 85%,
+    transparent
+  );
+}
+
+.blatt::before,
+.page-home .stage-inhalt.blatt::before {
+  position: sticky;
+  top: 0;
+  left: auto;
+  right: auto;
+  margin-top: calc(-1 * var(--auslauf));
+}
+
+.blatt { display: flow-root; overflow: clip; }
+
+/* Auf der Projektseite fiel der Rand der Metazeile bisher durch die
+   Kante des Blatts nach aussen, die Linie darueber lag auf der Kante.
+   flow-root haelt ihn jetzt drinnen, also steht er hier vor dem Blatt. */
+.project .blatt:has(> .wrap:first-of-type > .project-meta:first-child) { margin-top: var(--s4); }
+.project .blatt > .wrap:first-of-type > .project-meta:first-child { margin-top: 0; }
+
+/* Der Seitenkopf steht im Licht. Ein Streifen in Grundfarbe laege dort
+   ueber den Wellen, darum blendet hier die Schrift selbst aus. site.js
+   setzt --oben, die Stelle im Kopf, die gerade am oberen Bildschirmrand
+   steht, und die Klasse erst, wenn der Auslauf den Kopf erreicht: eine
+   Maske schneidet das Glas der Knoepfe darin vom Licht ab, vorher soll
+   sie nicht stehen. Der Verlauf ist der Streifen von oben, umgekehrt. */
+.hero-inner.blendet {
+  -webkit-mask: linear-gradient(
+    to bottom,
+    transparent calc(var(--oben) + var(--auslauf) * 0.4),
+    rgb(0 0 0 / 0.14) calc(var(--oben) + var(--auslauf) * 0.55),
+    rgb(0 0 0 / 0.45) calc(var(--oben) + var(--auslauf) * 0.7),
+    rgb(0 0 0 / 0.78) calc(var(--oben) + var(--auslauf) * 0.85),
+    #000 calc(var(--oben) + var(--auslauf))
+  );
+  mask: linear-gradient(
+    to bottom,
+    transparent calc(var(--oben) + var(--auslauf) * 0.4),
+    rgb(0 0 0 / 0.14) calc(var(--oben) + var(--auslauf) * 0.55),
+    rgb(0 0 0 / 0.45) calc(var(--oben) + var(--auslauf) * 0.7),
+    rgb(0 0 0 / 0.78) calc(var(--oben) + var(--auslauf) * 0.85),
+    #000 calc(var(--oben) + var(--auslauf))
+  );
+}
+
+/* Ohne Seitenkopf liegt nur die Grundfarbe hinter der Kapsel. Dort darf
+   der Streifen einfach fest stehen. */
+.page-legal:not(.hat-wellen) main::before {
+  position: fixed;
+  inset: 0 0 auto;
+}
+
+/* Wo das Blatt nicht schneiden kann, laege der Streifen ueber dem Licht.
+   Dann lieber gar nicht. */
+@supports not (overflow: clip) {
+  .blatt::before,
+  .page-home .stage-inhalt.blatt::before { content: none; }
+}
+
 /* ------------------------------------------------------- Startseite */
 
 /* Der Hero laesst unten einen Streifen frei, darin zeigt sich die

@@ -87,6 +87,12 @@ Zutaten.
 - **Keine Brechung über SVG-Filter.** Gemessen Bild für Bild lag der
   Unterschied mit und ohne bei 0.11 von 255, gekostet hat sie etwa das
   Dreifache.
+- **Unter der Kapsel blendet der Inhalt aus**, statt hart darunter zu
+  rutschen. Im Blatt macht das `.blatt::before`, ein klebender Streifen in
+  `--bg`, den das Blatt über `overflow: clip` an seiner Kante abschneidet
+  (darum auch `display: flow-root`). Der Seitenkopf steht im Licht und
+  blendet über eine Maske aus, `site.js` setzt dafür `--oben` und die
+  Klasse `blendet`. Die Höhe des Auslaufs ist `--auslauf`.
 - `position` in Sammelregeln ist eine Falle: die Kopfzeile ist jetzt
   `fixed` und liegt über der Seite, das Menü und die Lightbox-Knöpfe sind
   `fixed` oder `absolute`. Wo kein Licht hinter dem Kopf steht, braucht der

@@ -104,6 +104,39 @@
   bar.setAttribute("aria-hidden", "true");
   document.body.appendChild(bar);
 
+  /* ---------------------------------------- Auslauf unter der Kapsel */
+
+  // Im Blatt blendet ein Streifen den Inhalt aus, das macht das
+  // Stylesheet allein. Der Seitenkopf darueber steht im Licht und blendet
+  // ueber eine Maske aus. Die braucht die Stelle im Kopf, die gerade am
+  // oberen Bildschirmrand steht.
+  const seitenkopf = document.querySelector(".hero-page .hero-inner");
+  let kopfStart = 0;
+  let auslauf = 112;
+  let letztesOben = null;
+
+  const kopfVermessen = () => {
+    if (!seitenkopf) return;
+    kopfStart = seitenkopf.getBoundingClientRect().top + window.scrollY;
+    const blatt = document.querySelector(".blatt");
+    const h = blatt ? parseFloat(getComputedStyle(blatt, "::before").height) : NaN;
+    if (h > 0) auslauf = h;
+  };
+
+  const kopfAuslauf = (y) => {
+    if (!seitenkopf) return;
+    // Nach dem Kopf noch weiterzurechnen bringt nichts, er ist dann weg.
+    const oben = Math.min(y - kopfStart, seitenkopf.offsetHeight);
+    const an = oben + auslauf > 0;
+    seitenkopf.classList.toggle("blendet", an);
+    if (!an || oben === letztesOben) return;
+    letztesOben = oben;
+    seitenkopf.style.setProperty("--oben", `${oben}px`);
+  };
+
+  kopfVermessen();
+  addEventListener("resize", () => { kopfVermessen(); onScroll(); }, { passive: true });
+
   let ticking = false;
 
   const onScroll = () => {
@@ -111,6 +144,7 @@
     const y = window.scrollY;
     bar.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
     if (header) header.classList.toggle("is-stuck", y > 4);
+    kopfAuslauf(y);
     ticking = false;
   };
 
