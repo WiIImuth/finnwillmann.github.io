@@ -125,6 +125,9 @@ nach einem Commit `.lock`-Dateien liegen und spätere Befehle scheitern an
 
 - Weitere Arbeiten von itch.io sollen dazukommen. Shardcore ist seit dem
   28.10.2026 drin, Quelle waren `itch/` und `Docs/` im Shardcore-Projekt.
+  Catcall Chronicles II seit dem 14.12.2026, Text und Bilder von der
+  itch.io-Seite. Ob es allein oder im Team entstand, steht dort nicht,
+  deshalb hat die Datei noch keine `role`.
   Text und Bilder von Finn oder seiner itch.io-Seite, nicht erfunden. Eine
   neue Datei in `content/projects/` und `content/en/projects/` genügt,
   `arbeitZeile` stellt sie dar. Projekte stehen neueste zuerst

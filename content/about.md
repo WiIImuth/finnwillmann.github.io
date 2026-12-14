@@ -3,10 +3,11 @@ headline: Über mich
 lead: Game Design an der Hochschule Macromedia, Spiele in Unity und C#.
 ---
 
-Vier Spiele aus 2025 und 2026, zwei im Team und zwei allein. Bei Suitcase Sins,
-einem Game Jam über sieben Tage, lagen Visual Design und 3D-Modelling bei mir.
-Bei Carry Me Home die komplette technische Umsetzung in Unity und das
-Sound-Design. GrappleGlory und Shardcore sind Einzelarbeiten. Auf itch.io und
+Fünf Spiele aus 2025 und 2026, zwei davon bei Game Jams. Bei Suitcase Sins,
+einem Jam über sieben Tage, lagen Visual Design und 3D-Modelling bei mir.
+Catcall Chronicles II entstand an einem einzigen Jam-Tag. Bei Carry Me Home lag
+die komplette technische Umsetzung in Unity und das Sound-Design bei mir.
+GrappleGlory und Shardcore sind Einzelarbeiten. Auf itch.io und
 Instagram läuft alles unter dem Namen **Willmuth**.
 
 ## Schwerpunkte
