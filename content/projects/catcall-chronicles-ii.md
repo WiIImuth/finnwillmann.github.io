@@ -4,6 +4,7 @@ slug: catcall-chronicles-ii
 summary: Ein satirisches 3D-Spiel über den Heimweg nach einer Partynacht und über die Sprüche, Blicke und Typen auf diesem Weg. Entstanden an einem Tag bei einem Game Jam.
 year: 2026
 date: 2026-12
+role: Umsetzung in Unity
 stack:
   - Unity 6
   - C#
@@ -34,7 +35,7 @@ Catcall Chronicles II ist ein satirisches 3D-Spiel über diesen Heimweg. Es
 zeigt, wie sich ein Weg anfühlt, der eigentlich sicher sein sollte und es für
 viele nicht ist. Mal absurd komisch, mal unangenehm echt, meistens beides.
 
-Entstanden ist es an einem einzigen Tag bei einem Game Jam. Auf itch.io steht
+Entstanden ist es im Team an einem einzigen Tag bei einem Game Jam. Auf itch.io steht
 es als Prototyp in Version 0.1 für Windows.
 
 ## Warum dieses Spiel
@@ -71,6 +72,13 @@ nicht nur Sprüche über ihren Körper, sondern auch über ihre Herkunft. Jonas
 nur ein Blick bleibt.
 
 Dieselbe Strecke, andere Sprüche.
+
+## Was ich gemacht habe
+
+Die Spielidee ist im Team entstanden. Die Dialoge und die Catcall-Sprüche
+haben die anderen geschrieben. Bei mir lag die Umsetzung in Unity, dazu
+ein einfaches Dialogsystem und der Feinschliff am Ende.
+Häuser, Figuren und Interface stammen aus fertigen Asset-Paketen.
 
 ## Ist Luisa hier?
 

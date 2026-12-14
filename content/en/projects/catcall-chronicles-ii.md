@@ -4,6 +4,7 @@ slug: catcall-chronicles-ii
 summary: A satirical 3D game about the walk home after a night out, and about the comments, looks and guys along the way. Made in one day at a game jam.
 year: 2026
 date: 2026-12
+role: Implementation in Unity
 stack:
   - Unity 6
   - C#
@@ -34,7 +35,7 @@ Catcall Chronicles II is a satirical 3D game about that walk home. It shows
 what a route feels like that should be safe and, for many people, is not.
 Sometimes absurdly funny, sometimes uncomfortably real, mostly both.
 
-It was made in a single day at a game jam. On itch.io it is available as a
+It was made by a team in a single day at a game jam. On itch.io it is available as a
 prototype, version 0.1, for Windows.
 
 ## Why this game
@@ -71,6 +72,13 @@ from. Jonas (25) is coming from the queer party and never knows on the way
 home whether a look will stay just a look.
 
 The same route, different comments.
+
+## What I did
+
+The idea for the game came from the whole team. The dialogue and the catcall
+lines were written by the others. I implemented it in Unity, including a simple
+dialogue system and the final polish. Houses, characters and the
+interface come from ready made asset packs.
 
 ## Is Luisa here?
 
